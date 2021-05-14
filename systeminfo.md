@@ -4,5 +4,5 @@ systeminfo
 ```
 ## オプション
 ```
-
+systeminfo | find "KB"
 ```
