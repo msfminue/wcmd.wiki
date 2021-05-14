@@ -12,3 +12,4 @@
     * [cd](https://github.com/msfminue/wcmd/wiki/cd)
     * [dir](https://github.com/msfminue/wcmd/wiki/dir)
     * [mkdir](https://github.com/msfminue/wcmd/wiki/mkdir)
+    * [rmdir](https://github.com/msfminue/wcmd/wiki/rmdir)
