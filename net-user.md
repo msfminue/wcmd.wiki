@@ -12,6 +12,7 @@ net user XXX YYY
 ```
 ローカルアカウントXXXにパスワードをYYYを設定
 
+### 関連
 ```
 net localgroup administrators XXX /add
 ```
