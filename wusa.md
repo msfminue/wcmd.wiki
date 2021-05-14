@@ -4,6 +4,6 @@ wusa
 ```
 ## オプション
 ```
-wusa.exe /uninstall /kb:KB番号
+wusa /uninstall /kb:KB番号
 ```
 インストールされたKBのアンインストール
