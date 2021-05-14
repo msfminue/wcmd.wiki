@@ -4,5 +4,5 @@ wusa
 ```
 ## オプション
 ```
-
+wusa.exe /uninstall /kb:KB番号
 ```
