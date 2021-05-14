@@ -6,4 +6,4 @@ mkdir
 ```
 mkdir XXX
 ```
-XXXフォルダを作成
+フォルダ名XXXのフォルダを作成
