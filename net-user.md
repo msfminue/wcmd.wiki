@@ -1,3 +1,18 @@
+# 基本コマンド
 ```
-netu ser
+net user
 ```
+## オプション
+```
+net user XXX /add
+```
+ローカルアカウントXXXを追加
+```
+net user XXX YYY
+```
+ローカルアカウントXXXにパスワードをYYYを設定
+
+```
+net localgroup administrators XXX /add
+```
+ローカルアカウントXXXを管理者のグループに追加
