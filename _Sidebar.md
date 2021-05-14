@@ -7,3 +7,4 @@
     * [tracert](https://github.com/msfminue/wcmd/wiki/tracert)
   * [Windowsアップデート関係]
     * [systeminfo](https://github.com/msfminue/wcmd/wiki/systeminfo)
+      * [wusa](https://github.com/msfminue/wcmd/wiki/wusa)
