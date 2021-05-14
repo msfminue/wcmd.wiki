@@ -6,7 +6,11 @@ tracrt
 ```
 tracert google.com
 ```
-IPアドレス（192.168.1.1）、DNS（8.8.8.8）、DDNS（XXX.aaX.netvolante.jp）、URL（google.com）等への経路確認で使用
+IPアドレス（192.168.1.1）
+DNS（8.8.8.8）
+DDNS（XXX.aaX.netvolante.jp）
+URL（google.com）
+等への経路確認で使用
 ___
 
 ### 2重ルーターの確認
