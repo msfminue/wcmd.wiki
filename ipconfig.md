@@ -6,5 +6,3 @@ ipconfig
 ```
 ipconfig /all
 ```
-### 解説
-
