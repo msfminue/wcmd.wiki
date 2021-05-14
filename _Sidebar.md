@@ -8,7 +8,6 @@
   * [Windowsアップデート関係]
     * [systeminfo](https://github.com/msfminue/wcmd/wiki/systeminfo)
       * [wusa](https://github.com/msfminue/wcmd/wiki/wusa)
-
-  *[フォルダ＆ファイル操作]
+  * [フォルダ＆ファイル操作]
     * [cd](https://github.com/msfminue/wcmd/wiki/cd)
     * [dir](https://github.com/msfminue/wcmd/wiki/dir)
