@@ -7,4 +7,4 @@ net view
 ```
 net view XXX /all
 ```
-XXXの共有リソースを表示
+XXXの共有フォルダを表示
