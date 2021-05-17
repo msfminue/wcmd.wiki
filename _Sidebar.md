@@ -2,7 +2,7 @@
   * [Account]
     * [net user](https://github.com/msfminue/wcmd/wiki/net-user)
       * [net localgroup](https://github.com/msfminue/wcmd/wiki/net-localgroup)
-  * [Folders＆File]
+  * [Folder＆File]
     * [cd](https://github.com/msfminue/wcmd/wiki/cd)
     * [dir](https://github.com/msfminue/wcmd/wiki/dir)
     * [mkdir](https://github.com/msfminue/wcmd/wiki/mkdir)
