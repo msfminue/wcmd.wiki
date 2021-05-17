@@ -1,1 +1,1 @@
-https://github.com/msfminue/wcmd/wiki
+[TOP Page](https://github.com/msfminue/wcmd/wiki)
