@@ -2,7 +2,7 @@
 ```
 net user
 ```
-アカウント操作
+ユーザーアカウントの表示
 ## オプション
 ```
 net user XXX /add
@@ -11,7 +11,11 @@ net user XXX /add
 ```
 net user XXX YYY
 ```
-ローカルアカウントXXXにパスワードをYYYを設定
+ローカルアカウントXXXにパスワードYYYを設定
+```
+net user XXX /delete
+```
+ローカルアカウントXXXを削除
 
 ### 関連
 ```
