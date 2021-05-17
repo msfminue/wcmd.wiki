@@ -33,3 +33,7 @@ clear
 delete partition
 ```
 選択パーティションを削除
+```
+delete partition override
+```
+選択パーティションを強制削除
