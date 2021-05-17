@@ -6,4 +6,4 @@ net localgroup
 ```
 net localgroup administrators XXX /add
 ```
-ローカルアカウントXXXを管理者グループに追加
+ローカルアカウントXXXを管理者のグループに追加
