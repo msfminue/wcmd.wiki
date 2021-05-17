@@ -3,10 +3,10 @@
     * [アカウント操作](https://github.com/msfminue/wcmd/wiki/net-user)
       * [グループ操作](https://github.com/msfminue/wcmd/wiki/net-localgroup)
   * [Folder＆File]
-    * [cd](https://github.com/msfminue/wcmd/wiki/cd)
-    * [dir](https://github.com/msfminue/wcmd/wiki/dir)
-    * [mkdir](https://github.com/msfminue/wcmd/wiki/mkdir)
-    * [rmdir](https://github.com/msfminue/wcmd/wiki/rmdir)
+    * [フォルダー移動](https://github.com/msfminue/wcmd/wiki/cd)
+    * [フォルダー&ファイル表示](https://github.com/msfminue/wcmd/wiki/dir)
+    * [フォルダー作成](https://github.com/msfminue/wcmd/wiki/mkdir)
+    * [フォルダー削除](https://github.com/msfminue/wcmd/wiki/rmdir)
   * [Network]
     * [arp](https://github.com/msfminue/wcmd/wiki/arp)
     * [ipconfig](https://github.com/msfminue/wcmd/wiki/ipconfig)
