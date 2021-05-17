@@ -2,7 +2,6 @@
 ```
 diskpart
 ```
-
 ## オプション
 ```
 list disk
@@ -16,15 +15,11 @@ Xドライブを選択
 list partition
 ```
 パーティションの表示
-### 関連
-```
-select disk X
-```
-Xドライブを選択
 ```
 select partition X
 ```
 Xパーティションを選択
+### 関連
 ```
 clear
 ```
