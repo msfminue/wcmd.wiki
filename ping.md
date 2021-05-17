@@ -7,11 +7,12 @@ ping
 ping -t 
 ```
 中断されるまでping
+
 Ctrl+Cで中断
 ```
-ping -n
+ping -X
 ```
-n回ping
+X回ping
 ```
 ping -4
 ```
