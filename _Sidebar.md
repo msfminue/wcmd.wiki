@@ -9,6 +9,7 @@
     * [rmdir](https://github.com/msfminue/wcmd/wiki/rmdir)
   * [Network]
     * [arp](https://github.com/msfminue/wcmd/wiki/arp)
+    * [hostname](https://github.com/msfminue/wcmd/wiki/hostname)
     * [ipconfig](https://github.com/msfminue/wcmd/wiki/ipconfig)
     * [netstat](https://github.com/msfminue/wcmd/wiki/netstat)
     * [net share](https://github.com/msfminue/wcmd/wiki/net-share)
