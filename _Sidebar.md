@@ -3,6 +3,8 @@
     * [arp](https://github.com/msfminue/wcmd/wiki/arp)
     * [ipconfig](https://github.com/msfminue/wcmd/wiki/ipconfig)
     * [netstat](https://github.com/msfminue/wcmd/wiki/netstat)
+    * [net share](https://github.com/msfminue/wcmd/wiki/net share)
+    * [net view](https://github.com/msfminue/wcmd/wiki/net view)
     * [ping](https://github.com/msfminue/wcmd/wiki/ping)
     * [tracert](https://github.com/msfminue/wcmd/wiki/tracert)
   * [Windowsアップデート関係]
