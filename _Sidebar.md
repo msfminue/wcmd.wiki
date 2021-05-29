@@ -18,6 +18,8 @@
     * [net view](https://github.com/msfminue/wcmd/wiki/net-view)
     * [ping](https://github.com/msfminue/wcmd/wiki/ping)
     * [tracert](https://github.com/msfminue/wcmd/wiki/tracert)
+  * [Password Reset]
+    * [systeminfo](https://github.com/msfminue/wcmd/wiki/ )
   * [Windows Update]
     * [systeminfo](https://github.com/msfminue/wcmd/wiki/systeminfo)
       * [wusa](https://github.com/msfminue/wcmd/wiki/wusa)
