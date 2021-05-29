@@ -12,7 +12,7 @@ list volume
 ```
 ボリュームの表示
 
-Cドライブの確認
+OSインストールドライブの確認等
 ```
 select disk X
 ```
