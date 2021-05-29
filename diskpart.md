@@ -1,8 +1,8 @@
-# 基本コマンド
+# 基本構文
 ```
 diskpart
 ```
-## オプション
+### 関連
 ```
 list disk
 ```
@@ -19,7 +19,6 @@ list partition
 select partition X
 ```
 Xパーティションを選択
-### 関連
 ```
 clear
 ```
