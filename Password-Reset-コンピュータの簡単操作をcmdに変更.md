@@ -16,9 +16,6 @@ cd /d X:
 cd \windows\system32
 ```
 ```
-cd \windows\system32
-```
-```
 ren utilman.exe utilman.org
 ```
 ```
