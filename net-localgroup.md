@@ -3,7 +3,7 @@
 net localgroup
 ```
 グループ操作
-## オプション
+## 活用
 ```
 net localgroup administrators XXX /add
 ```
