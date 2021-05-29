@@ -1,8 +1,8 @@
-# 基本コマンド
+# 基本構文
 ```
 systeminfo
 ```
-## オプション
+## 活用
 ```
 systeminfo | find "KB"
 ```
