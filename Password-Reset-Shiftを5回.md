@@ -1,5 +1,4 @@
 ## 活用
-###  パスワード入力画面でShiftを5回押す
 ```
 diskpart
 ```
@@ -22,6 +21,8 @@ ren sethc.exe sethc_exe
 ```
 copy cmd.exe sethc.exe
 ```
+## ログイン画面での操作
+###  パスワード入力画面でShiftを5回押す
 ```
 net user
 ```
