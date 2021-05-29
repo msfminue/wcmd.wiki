@@ -21,6 +21,9 @@ ren sethc.exe sethc_exe
 ```
 copy cmd.exe sethc.exe
 ```
+```
+exit
+```
 ## ログイン画面での操作
 ### Shiftを5回押す
 ```
