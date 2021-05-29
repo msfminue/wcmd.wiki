@@ -8,6 +8,12 @@ list disk
 ```
 ディスクの表示
 ```
+list volume
+```
+ボリュームの表示
+
+Cドライブの確認
+```
 select disk X
 ```
 Xドライブを選択
