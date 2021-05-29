@@ -2,7 +2,7 @@
 ```
 ipconfig
 ```
-## オプション
+## 活用
 ```
 ipconfig /all
 ```
