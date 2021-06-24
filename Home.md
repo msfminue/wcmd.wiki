@@ -10,6 +10,3 @@ help [コマンド]
 ```
 
 実行できない場合は管理者権限で実行
-
-
-[IPアドレスからホスト名を検索](https://github.com/msfminue/wcmd/wiki/nbtstat)
