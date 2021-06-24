@@ -9,4 +9,4 @@
 help [コマンド]
 ```
 
-[IPアドレスからホスト名を調べる](https://github.com/msfminue/wcmd/wiki/nbtstat)
+実行できない場合は管理者権限で実行すること
