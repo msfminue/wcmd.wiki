@@ -9,4 +9,4 @@
 help [コマンド]
 ```
 
-### IPアドレスからホスト名を調べる
+### [IPアドレスからホスト名を調べる](https://github.com/msfminue/wcmd/wiki/nbtstat)
