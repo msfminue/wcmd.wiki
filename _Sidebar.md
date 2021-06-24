@@ -13,6 +13,7 @@
     * [arp](https://github.com/msfminue/wcmd/wiki/arp)
     * [hostname](https://github.com/msfminue/wcmd/wiki/hostname)
     * [ipconfig](https://github.com/msfminue/wcmd/wiki/ipconfig)
+    * [nbtstat](https://github.com/msfminue/wcmd/wiki/nbtstat)
     * [netstat](https://github.com/msfminue/wcmd/wiki/netstat)
     * [net share](https://github.com/msfminue/wcmd/wiki/net-share)
     * [net view](https://github.com/msfminue/wcmd/wiki/net-view)
