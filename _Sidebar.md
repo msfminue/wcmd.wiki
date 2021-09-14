@@ -21,7 +21,7 @@
     * [tracert](https://github.com/msfminue/wcmd/wiki/tracert)
   * [Password Reset]
     * [sethc](https://github.com/msfminue/wcmd/wiki/Password-Reset-sethc)
-    * [utilman](https://github.com/msfminue/wcmd/wiki/Password-Reset-%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%81%AE%E7%B0%A1%E5%8D%98%E6%93%8D%E4%BD%9C%E3%82%92cmd%E3%81%AB%E5%A4%89%E6%9B%B4)
+    * [utilman](https://github.com/msfminue/wcmd/wiki/Password-Reset-utilman)
   * [Windows Update]
     * [systeminfo](https://github.com/msfminue/wcmd/wiki/systeminfo)
       * [wusa](https://github.com/msfminue/wcmd/wiki/wusa)
