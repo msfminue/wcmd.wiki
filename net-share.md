@@ -7,6 +7,9 @@ net share
 ## 活用
 管理者で実行
 ```
+mkdir c:\XXX
+```
+```
 md c:\XXX
 ```
 Cドライブ直下にXXXフォルダを作成
