@@ -17,3 +17,7 @@ X回ping
 ping -4
 ```
 IPv4でのping
+```
+ping -4 ホスト名
+```
+ホスト名のIPv4あてにping
