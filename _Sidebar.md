@@ -22,6 +22,8 @@
   * [Password Reset]
     * [sethc](https://github.com/msfminue/wcmd/wiki/Password-Reset-sethc)
     * [utilman](https://github.com/msfminue/wcmd/wiki/Password-Reset-utilman)
+  * [powercfg]
+    * [batteryreport](https://github.com/msfminue/wcmd/wiki/powercfg--batteryreport)
   * [Windows Update]
     * [systeminfo](https://github.com/msfminue/wcmd/wiki/systeminfo)
       * [wusa](https://github.com/msfminue/wcmd/wiki/wusa)
