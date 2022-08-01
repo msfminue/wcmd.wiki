@@ -1,3 +1,4 @@
+# 基本構文
 ## バッテリー情報確認
 ```
 powercfg  batteryreport
