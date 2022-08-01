@@ -1,6 +1,10 @@
 # 基本構文
-## バッテリー情報確認
 ```
-powercfg  batteryreport
+powercfg
 ```
-Cドライブのユーザーフォルダ内に.htmlで出力される
+
+## 活用
+```
+powercfg /batteryreport
+```
+バッテリー情報がユーザーフォルダ内に.htmlで出力される
