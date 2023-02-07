@@ -26,7 +26,11 @@ select partition X
 ```
 Xパーティションを選択
 ```
-clear
+clean
+```
+選択ドライブの情報を削除
+```
+format
 ```
 選択ドライブをフォーマット
 ```
