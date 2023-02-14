@@ -1,7 +1,8 @@
 * [home]
   * [Account]
-    * [net user](https://github.com/msfminue/wcmd/wiki/net-user)
-      * [net localgroup](https://github.com/msfminue/wcmd/wiki/net-localgroup)
+    * [net accounts](https://github.com/msfminue/wcmd/wiki/net-accounts)
+      * [net user](https://github.com/msfminue/wcmd/wiki/net-user)
+        * [net localgroup](https://github.com/msfminue/wcmd/wiki/net-localgroup)
   * [Disk]
     * [diskpart](https://github.com/msfminue/wcmd/wiki/diskpart)
   * [Folder＆File]
