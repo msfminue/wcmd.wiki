@@ -16,6 +16,7 @@
     * [ipconfig](https://github.com/msfminue/wcmd/wiki/ipconfig)
     * [nbtstat](https://github.com/msfminue/wcmd/wiki/nbtstat)
     * [netstat](https://github.com/msfminue/wcmd/wiki/netstat)
+    * [netsh](https://github.com/msfminue/wcmd/wiki/netsh)
     * [net share](https://github.com/msfminue/wcmd/wiki/net-share)
     * [net view](https://github.com/msfminue/wcmd/wiki/net-view)
     * [ping](https://github.com/msfminue/wcmd/wiki/ping)
