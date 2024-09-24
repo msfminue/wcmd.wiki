@@ -19,6 +19,7 @@
     * [netsh](https://github.com/msfminue/wcmd/wiki/netsh)
     * [net share](https://github.com/msfminue/wcmd/wiki/net-share)
     * [net view](https://github.com/msfminue/wcmd/wiki/net-view)
+    * [nslookup](https://github.com/msfminue/wcmd/wiki/nslookup)
     * [ping](https://github.com/msfminue/wcmd/wiki/ping)
     * [tracert](https://github.com/msfminue/wcmd/wiki/tracert)
   * [Password Reset]
